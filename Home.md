@@ -6,6 +6,7 @@ Ik heb besloten de website [historischekaart.nl](https://www.historischekaart.nl
 
 Er kwam een score met een uitslag van 84 van de 100 uit. Dit betekend dat het niet vreselijk is maar dat er nog een hoop is wat verbeterd kan worden. Een aantal opmerkingen die ik uit het rapport kreeg waren:
 
+## Errors
 `[role]s do not have all required [aria-*] attributes`
 > Aria elementen worden gebruikt om duidelijker aan te geven waarvoor bepaalde elementen gebruikt worden. Omdat dit slecht is aangegeven in de zoekbar van de website kunnen screen readers moeilijk achterhalen wat het verschil tussen een zoekbalk en een text veld is. 
 
@@ -15,7 +16,6 @@ Er kwam een score met een uitslag van 84 van de 100 uit. Dit betekend dat het ni
 > `role="textbox" contenteditable aria-labelledby="zoekbalk" aria-required="true"`
 > Door zoekbalk aan te geven weet een reader precies wat wat hij tegen komt en dit maakt het voor de gebruiker veel makkelijker.
 
-## Errors
 `[user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.`
 > Dit betekend dat de website inzoomen uitschakelt voor de gebruikers. Dit is een probleem voor mensen die een niet alles goed kunnen zien op het scherm en die moeten inzoomen. 
 
