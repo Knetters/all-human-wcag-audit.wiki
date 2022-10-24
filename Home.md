@@ -22,5 +22,9 @@ Er kwam een score met een uitslag van 84 van de 100 uit. Dit betekend dat het ni
 > Om dit op te lossen haal je `user-scalable=no" weg uit de meta tag` . dan krijg je dit `<meta name="viewport" content="width=device-width, initial-scale=1">`
 
 `Background and foreground colors do not have a sufficient contrast ratio.`
+> Voor sommige mensen is het heel lastig om tekst te lezen die niet goed in contrast staat met de kleur van de achtergrond. Dit is heel vervelend want in dit gebal gaat het om de titels van producten die je kan kopen. De achtergrond is wit en de tekstkleur is #777. Dat is grijs. Je zou de tekst zwart kunnen maken (#000). Zo is het beter leesbaar.
 
 `Links do not have a discernible name`
+> Vertaald: De link heeft geen beschrijfbare naam. Er is een link gemaakt naar een andere pagina toe zonder een naam. Screen readers weten nu niet wat de link doet en als je zelf een screen reader gebruikt weet je dus ook niet wat de link doet. Je zou er op moeten klikken om er achter te komen wat de informatie van de pagina is waar de link naartoe linkt. 
+
+> Je kan binnen de a tags tekst neerzetten. Als het niet mooi is kan je het voor desktop verbergen maar voor readers zichtbaar houden. 
