@@ -57,9 +57,11 @@ Wanneer je in de code kijkt zie je ook dat de alt tag in de afbeeldingen leeg zi
 
 ## Interactive elements test
 
-De website is best statisch, de enige elementen waar ik aan kan denken die interactief zijn is de menubalk, de winkelmand, en de knoppen die verspreid zijn over de website.
+De website is best statisch, de enige elementen waar ik aan kan denken die interactief zijn is de menubalk, de winkelmand, en de knoppen die verspreid zijn over de website. 
 
 ## Headings and landmarks test
+
+Zowel op de homepage als alle product pagina's staan `<h1>` tags. De website is semantisch ook goed in elkaar gezet. Er is duidelijk onderscheid tussen een header, main en een footer. Er is alleen weinig gebruik gemaakt van sections en articles.
 
 ## Conclusie
 
