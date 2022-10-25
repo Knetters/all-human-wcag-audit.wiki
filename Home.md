@@ -2,11 +2,20 @@
 
 Ik heb besloten de website [historischekaart.nl](https://www.historischekaart.nl/) te controleren op accessibility.
 
+## Keyboard navigatie test
+De website is best vriendelijk gemaakt voor mensen die alleen een keyboard willen gebruiken. Al bij de eerste keer dat je op tab drukt wordt er een verborgen veld naarvoren gebracht waar je kan kiezen om meteen naar de inhoud van de webshop te gaan.
+![image](https://user-images.githubusercontent.com/60781257/197712342-a55db47a-5d6b-4146-8140-8a62539552a8.png)
+
+Ik merk wel al gelijk dat er een hele hoop tekst en knoppen geen echte tekst en knoppen zijn maar een afbeelding met alles er in verwerkt. Je kan er met een toetsenbord naartoe navigeren maar je krijgt niet alle opties die dan in het "blok" zitten.
+
+Dit is één afbeelding:
+![image](https://user-images.githubusercontent.com/60781257/197712834-c4e13a76-4e4d-4d49-bebc-a5b20ef13e02.png)
+
+## Lighthouse test
 <img width="1184" alt="Screenshot 2022-10-24 at 11 30 26" src="https://user-images.githubusercontent.com/60781257/197495403-b5d5b5f5-7b73-416f-92ab-0d5f1efce54e.png">
 
 Er kwam een score met een uitslag van 84 van de 100 uit. Dit betekend dat het niet vreselijk is maar dat er nog een hoop is wat verbeterd kan worden. Een aantal opmerkingen die ik uit het rapport kreeg waren:
 
-## Errors
 `[role]s do not have all required [aria-*] attributes`
 > Aria elementen worden gebruikt om duidelijker aan te geven waarvoor bepaalde elementen gebruikt worden. Omdat dit slecht is aangegeven in de zoekbar van de website kunnen screen readers moeilijk achterhalen wat het verschil tussen een zoekbalk en een text veld is. 
 
@@ -28,3 +37,9 @@ Er kwam een score met een uitslag van 84 van de 100 uit. Dit betekend dat het ni
 > Vertaald: De link heeft geen beschrijfbare naam. Er is een link gemaakt naar een andere pagina toe zonder een naam. Screen readers weten nu niet wat de link doet en als je zelf een screen reader gebruikt weet je dus ook niet wat de link doet. Je zou er op moeten klikken om er achter te komen wat de informatie van de pagina is waar de link naartoe linkt. 
 
 > Je kan binnen de a tags tekst neerzetten. Als het niet mooi is kan je het voor desktop verbergen maar voor readers zichtbaar houden. 
+
+## Screen reader test
+
+## Interactive elements test
+
+## Headings and landmarks test
