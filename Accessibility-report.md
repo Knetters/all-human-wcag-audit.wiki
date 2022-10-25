@@ -53,6 +53,8 @@ Alle producten zitten ook in een `<ul>` en wanneer ik er met mijn muis over een 
 
 In het bestel proces is heel veel wel goed. Alle velden waar je dingen kan invullen hebben een naam en de screen reader laat dan ook horen wat je er moet invullen en of het alleen nummers moeten zijn (bij het aantal bijvoorbeeld). Het enige veld waar het mis ging was het veld waar je je straatnaam en huisnummer in moest voeren. Mijn screen reader bleef maar "tekst bewerken vereist" roepen.
 
+Wanneer je in de code kijkt zie je ook dat de alt tag in de afbeeldingen leeg zijn. Er staat gewoon `alt=""` zonder iets er in. Daar heb je helemaal niks aan. Helemaal niet als je een screen reader gebruikt om te horen welke afbeeldinge er wordt getoond.
+
 ## Interactive elements test
 
 De website is best statisch, de enige elementen waar ik aan kan denken die interactief zijn is de menubalk, de winkelmand, en de knoppen die verspreid zijn over de website.
