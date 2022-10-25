@@ -3,12 +3,14 @@
 Ik heb besloten de website [historischekaart.nl](https://www.historischekaart.nl/) te controleren op accessibility.
 
 ## Keyboard navigatie test
-De website is best vriendelijk gemaakt voor mensen die alleen een keyboard willen gebruiken. Al bij de eerste keer dat je op tab drukt wordt er een verborgen veld naar voren gebracht waar je kan kiezen om meteen naar de inhoud van de webshop te gaan.
+De website is best vriendelijk gemaakt voor mensen die alleen een keyboard willen gebruiken. Al bij de eerste keer dat je op tab drukt wordt er een verborgen veld naar voren gebracht met de tekst "ga direct naar de content". Hier kan kiezen om meteen naar de inhoud van de webshop te gaan.
 
 Ik merk wel al gelijk dat er een hele hoop tekst en knoppen geen echte tekst en knoppen zijn maar een afbeelding met alles er in verwerkt. Je kan er met een toetsenbord naartoe navigeren maar je krijgt niet alle opties die dan in het "blok" zitten.
 
 Dit is één afbeelding:
 ![image](https://user-images.githubusercontent.com/60781257/197712834-c4e13a76-4e4d-4d49-bebc-a5b20ef13e02.png)
+
+Op de product pagina is het gelukkig niet allemaal in één afbeelding gezet. Het is wel een beetje veel werk om via het toetsenbord een bestelling te plaatsen. Je moet vijftien keer op tab klikken voordat je op de bestel knop kan klikken en dat is met de "ga direct naar de content" knop, anders is het 29 keer.
 
 ## Lighthouse test
 <img width="1184" alt="Screenshot 2022-10-24 at 11 30 26" src="https://user-images.githubusercontent.com/60781257/197495403-b5d5b5f5-7b73-416f-92ab-0d5f1efce54e.png">
