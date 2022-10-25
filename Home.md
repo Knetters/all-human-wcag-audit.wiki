@@ -3,8 +3,7 @@
 Ik heb besloten de website [historischekaart.nl](https://www.historischekaart.nl/) te controleren op accessibility.
 
 ## Keyboard navigatie test
-De website is best vriendelijk gemaakt voor mensen die alleen een keyboard willen gebruiken. Al bij de eerste keer dat je op tab drukt wordt er een verborgen veld naarvoren gebracht waar je kan kiezen om meteen naar de inhoud van de webshop te gaan.
-![image](https://user-images.githubusercontent.com/60781257/197712342-a55db47a-5d6b-4146-8140-8a62539552a8.png)
+De website is best vriendelijk gemaakt voor mensen die alleen een keyboard willen gebruiken. Al bij de eerste keer dat je op tab drukt wordt er een verborgen veld naar voren gebracht waar je kan kiezen om meteen naar de inhoud van de webshop te gaan.
 
 Ik merk wel al gelijk dat er een hele hoop tekst en knoppen geen echte tekst en knoppen zijn maar een afbeelding met alles er in verwerkt. Je kan er met een toetsenbord naartoe navigeren maar je krijgt niet alle opties die dan in het "blok" zitten.
 
