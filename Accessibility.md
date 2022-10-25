@@ -55,6 +55,11 @@ In het bestel proces is heel veel wel goed. Alle velden waar je dingen kan invul
 
 ## Interactive elements test
 
+De website is best statisch, de enige elementen waar ik aan kan denken die interactief zijn is de menubalk, de winkelmand, en de knoppen die verspreid zijn over de website.
+
 ## Headings and landmarks test
 
 ## Conclusie
+
+
+ALT ONTBREEKT OP ALLE AFBEELDINGEN, ER IS WEL EEN TAG MAAR DIE IS LEEG
