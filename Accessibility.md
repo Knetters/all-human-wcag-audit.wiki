@@ -8,6 +8,7 @@ De website is best vriendelijk gemaakt voor mensen die alleen een keyboard wille
 Ik merk wel al gelijk dat er een hele hoop tekst en knoppen geen echte tekst en knoppen zijn maar een afbeelding met alles er in verwerkt. Je kan er met een toetsenbord naartoe navigeren maar je krijgt niet alle opties die dan in het "blok" zitten.
 
 Dit is één afbeelding:
+
 ![image](https://user-images.githubusercontent.com/60781257/197712834-c4e13a76-4e4d-4d49-bebc-a5b20ef13e02.png)
 
 Op de product pagina is het gelukkig niet allemaal in één afbeelding gezet. Het is wel een beetje veel werk om via het toetsenbord een bestelling te plaatsen. Je moet vijftien keer op tab klikken voordat je op de bestel knop kan klikken en dat is met de "ga direct naar de content" knop, anders is het 29 keer.
@@ -41,6 +42,7 @@ Er kwam een score met een uitslag van 84 van de 100 uit. Dit betekend dat het ni
 
 ## Screen reader test
 Met een screen reader loop ik al meteen tegen het volgende aan. Ik had tijdens de keyboard test al snel opgemerkt dat er veel informatie in grote afbeeldingen staan. Dit zijn dan ook weer drie afbeeldingen zonder echte tekst.
+
 ![image](https://user-images.githubusercontent.com/60781257/197717717-643bd713-51ca-4e19-beb1-9ece731b1db5.png)
 
 De screen reader wist ook niet helemaal wat het precies was dus ik kreeg gewoon de link voorgelezen. Zoals je kan zien is dit wel een knop naar een andere pagina toe. Ook voor semantische html is dit natuurlijk niks.
