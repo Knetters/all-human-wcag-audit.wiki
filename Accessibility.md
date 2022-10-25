@@ -5,6 +5,8 @@ Ik heb besloten de website [historischekaart.nl](https://www.historischekaart.nl
 ## Keyboard navigatie test
 De website is best vriendelijk gemaakt voor mensen die alleen een keyboard willen gebruiken. Al bij de eerste keer dat je op tab drukt wordt er een verborgen veld naar voren gebracht met de tekst "ga direct naar de content". Hier kan kiezen om meteen naar de inhoud van de webshop te gaan.
 
+Alle gefocuste elementen komen goed overeen met de volgorde van de website en er zijn geen elementen waarvan ik vind dat ze niet nodig staan. Ik zie wel dat de winkelwagen twee keer wordt aangegeven, de tekst en het icoontje zijn twee losse elementen.
+
 Ik merk wel al gelijk dat er een hele hoop tekst en knoppen geen echte tekst en knoppen zijn maar een afbeelding met alles er in verwerkt. Je kan er met een toetsenbord naartoe navigeren maar je krijgt niet alle opties die dan in het "blok" zitten.
 
 Dit is één afbeelding:
