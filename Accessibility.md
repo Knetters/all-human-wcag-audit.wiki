@@ -47,7 +47,7 @@ Met een screen reader loop ik al meteen tegen het volgende aan. Ik had tijdens d
 
 De screen reader wist ook niet helemaal wat het precies was dus ik kreeg gewoon de link voorgelezen. Zoals je kan zien is dit wel een knop naar een andere pagina toe. Ook voor semantische html is dit natuurlijk niks.
 
-Alle producten zitten ook in een <ul> en wanneer ik er met mijn muis over een afbeelding heen ga krijg ik "lijst item" en verder niks. Ik moet specifiek over de titel gaan met de muis als ik wil weten wat er op de afbeelding staat. Uit het lighthouse raport bleek ook dat het contrast niet optimaal is van de titels onder de afbeeldingen. 
+Alle producten zitten ook in een `<ul>` en wanneer ik er met mijn muis over een afbeelding heen ga krijg ik "lijst item" en verder niks. Ik moet specifiek over de titel gaan met de muis als ik wil weten wat er op de afbeelding staat. Uit het lighthouse raport bleek ook dat het contrast niet optimaal is van de titels onder de afbeeldingen. 
 
 In het bestel proces is heel veel wel goed. Alle velden waar je dingen kan invullen hebben een naam en de screen reader laat dan ook horen wat je er moet invullen en of het alleen nummers moeten zijn (bij het aantal bijvoorbeeld). Het enige veld waar het mis ging was het veld waar je je straatnaam en huisnummer in moest voeren. Mijn screen reader bleef maar "tekst bewerken vereist" roepen.
 
