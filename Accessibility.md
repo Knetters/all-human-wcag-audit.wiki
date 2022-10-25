@@ -40,7 +40,9 @@ Er kwam een score met een uitslag van 84 van de 100 uit. Dit betekend dat het ni
 > Je kan binnen de a tags tekst neerzetten. Als het niet mooi is kan je het voor desktop verbergen maar voor readers zichtbaar houden. 
 
 ## Screen reader test
-Met een screen reader loop ik al meteen tegen het volgende aan. Ik had het al gezien tijdens de keyboard test maar
+Met een screen reader loop ik al meteen tegen het volgende aan. Ik had tijdens de keyboard test al snel opgemerkt dat er veel informatie in grote afbeeldingen staan. 
+![image](https://user-images.githubusercontent.com/60781257/197717717-643bd713-51ca-4e19-beb1-9ece731b1db5.png)
+
 
 ## Interactive elements test
 
